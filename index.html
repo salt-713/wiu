@@ -23,11 +23,11 @@
                 extend: {
                     colors: {
                         navy: {
-                            950: '#061224',
-                            900: '#0A1E3D',
-                            850: '#0F294A',
-                            800: '#163661',
-                            700: '#214A80'
+                            950: '#380915',
+                            900: '#5B1325',
+                            850: '#6E172D',
+                            800: '#821D37',
+                            700: '#9B2645'
                         },
                         gold: {
                             300: '#EBD18D',
@@ -39,7 +39,7 @@
                         },
                         alabaster: '#FAF9F6',
                         stone: {
-                            150: '#EFECE6'
+                            150: '#EDE6DF'
                         }
                     },
                     fontFamily: {
@@ -48,9 +48,9 @@
                         arabic: ['Cairo', 'sans-serif']
                     },
                     boxShadow: {
-                        'editorial': '0 24px 60px -15px rgba(10, 30, 61, 0.12)',
-                        'gold-glow': '0 10px 35px -5px rgba(200, 155, 60, 0.32)',
-                        'glass': '0 12px 40px 0 rgba(6, 18, 36, 0.08)'
+                        'editorial': '0 24px 60px -15px rgba(91, 19, 37, 0.16)',
+                        'gold-glow': '0 10px 35px -5px rgba(200, 155, 60, 0.34)',
+                        'glass': '0 12px 40px 0 rgba(56, 9, 21, 0.09)'
                     }
                 }
             }
@@ -61,7 +61,7 @@
         /* Refined Custom Scrollbar */
         ::-webkit-scrollbar { width: 7px; }
         ::-webkit-scrollbar-track { background: #FAF9F6; }
-        ::-webkit-scrollbar-thumb { background: #0A1E3D; border-radius: 99px; }
+        ::-webkit-scrollbar-thumb { background: #5B1325; border-radius: 99px; }
         ::-webkit-scrollbar-thumb:hover { background: #C89B3C; }
 
         /* Hairline Gold Borders & Ambient Textures */
@@ -72,16 +72,16 @@
             border-bottom: 1px solid rgba(200, 155, 60, 0.25);
         }
         .hero-overlay {
-            background: radial-gradient(circle at 75% 35%, rgba(15, 41, 74, 0.65) 0%, rgba(10, 30, 61, 0.92) 55%, rgba(6, 18, 36, 0.98) 100%);
+            background: radial-gradient(circle at 75% 35%, rgba(110, 23, 45, 0.65) 0%, rgba(91, 19, 37, 0.92) 55%, rgba(56, 9, 21, 0.98) 100%);
         }
         .architectural-grid {
             background-size: 48px 48px;
             background-image: 
-                linear-gradient(to right, rgba(200, 155, 60, 0.07) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(200, 155, 60, 0.07) 1px, transparent 1px);
+                linear-gradient(to right, rgba(200, 155, 60, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(200, 155, 60, 0.08) 1px, transparent 1px);
         }
         .glass-header {
-            background: rgba(250, 249, 246, 0.88);
+            background: rgba(250, 249, 246, 0.90);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
         }
@@ -174,7 +174,7 @@
                         <!-- Bespoke SVG Academic Crest of Wadi International University -->
                         <svg class="w-9 h-9 sm:w-10 sm:h-10" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <!-- Outer Laurel & Shield -->
-                            <path d="M40 8L14 19V38C14 55.5 25.1 71.1 40 75C54.9 71.1 66 55.5 66 38V19L40 8Z" fill="#0F294A" stroke="#D4AF37" stroke-width="3"/>
+                            <path d="M40 8L14 19V38C14 55.5 25.1 71.1 40 75C54.9 71.1 66 55.5 66 38V19L40 8Z" fill="#6E172D" stroke="#D4AF37" stroke-width="3"/>
                             <path d="M40 13L19 22V38C19 52.5 28.1 65.5 40 69C51.9 65.5 61 52.5 61 38V22L40 13Z" stroke="#C89B3C" stroke-width="1" stroke-dasharray="2 2"/>
                             <!-- Open Book of Knowledge -->
                             <path d="M25 46C25 46 32 44 40 48C48 44 55 46 55 46V55C55 55 48 53 40 57C32 53 25 55 25 55V46Z" fill="#D4AF37"/>
@@ -245,7 +245,7 @@
     <section class="relative min-h-[90vh] flex items-center bg-navy-950 overflow-hidden">
         <!-- High-Resolution Campus Architecture Backdrop -->
         <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=2000&q=85" 
-             onerror="this.src='https://placehold.co/1920x1080/0A1E3D/D4AF37?text=Wadi+International+University+Campus'"
+             onerror="this.src='https://placehold.co/1920x1080/5B1325/D4AF37?text=Wadi+International+University+Campus'"
              alt="Wadi International University Architecture" 
              class="absolute inset-0 w-full h-full object-cover object-center opacity-45 scale-105">
         
@@ -380,7 +380,7 @@
                 <div class="lg:col-span-6 relative">
                     <div class="relative rounded-3xl overflow-hidden shadow-editorial border border-gold-500/30">
                         <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=85" 
-                             onerror="this.src='https://placehold.co/800x650/0A1E3D/D4AF37?text=WIU+Academic+Tradition'"
+                             onerror="this.src='https://placehold.co/800x650/5B1325/D4AF37?text=WIU+Academic+Tradition'"
                              alt="Wadi International University Graduation & Academic Heritage" 
                              class="w-full h-[460px] object-cover">
                         <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
@@ -601,7 +601,7 @@
                 <!-- Interactive Panorama with Clickable Hotspots (8 Cols) -->
                 <div class="lg:col-span-8 relative rounded-3xl overflow-hidden shadow-editorial border border-gold-500/30 h-[420px] sm:h-[500px] bg-navy-900">
                     <img id="campusMainImg" src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1500&q=85" 
-                         onerror="this.src='https://placehold.co/1200x800/0A1E3D/D4AF37?text=WIU+Campus+Panorama'"
+                         onerror="this.src='https://placehold.co/1200x800/5B1325/D4AF37?text=WIU+Campus+Panorama'"
                          alt="WIU Campus Interactive Map" 
                          class="w-full h-full object-cover opacity-85 transition-all duration-500">
                     <div class="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-navy-950/20"></div>
@@ -661,7 +661,7 @@
                 <div class="lg:col-span-7 bg-alabaster rounded-3xl overflow-hidden gold-hairline shadow-sm flex flex-col justify-between group">
                     <div class="relative h-72 overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=85" 
-                             onerror="this.src='https://placehold.co/800x500/0A1E3D/D4AF37?text=WIU+Symposium'"
+                             onerror="this.src='https://placehold.co/800x500/5B1325/D4AF37?text=WIU+Symposium'"
                              alt="Medical Research Symposium" 
                              class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <span class="absolute top-4 start-4 px-3.5 py-1 rounded-full bg-navy-900/90 text-gold-400 text-xs font-bold">Featured Symposium • Dec 2026</span>
